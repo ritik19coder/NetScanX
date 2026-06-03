@@ -63,7 +63,7 @@ pip install python-nmap
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/YOUR_USERNAME/NetScanX.git
+git clone https://github.com/ritik19coder/NetScanX.git
 cd NetScanX
 
 # 2. Install the Python dependency
